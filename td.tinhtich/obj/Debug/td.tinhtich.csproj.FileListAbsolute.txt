@@ -1,0 +1,11 @@
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\bin\Debug\td.tinhtich.exe.config
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\bin\Debug\td.tinhtich.exe
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\bin\Debug\td.tinhtich.pdb
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\obj\Debug\td.tinhtich.csproj.AssemblyReference.cache
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\obj\Debug\td.tinhtich.Form1.resources
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\obj\Debug\td.tinhtich.Properties.Resources.resources
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\obj\Debug\td.tinhtich.csproj.GenerateResource.cache
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\obj\Debug\td.tinhtich.csproj.CoreCompileInputs.cache
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\obj\Debug\td.tinhtich.exe
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\obj\Debug\td.tinhtich.pdb
+C:\Users\ACER\source\repos\td.tinhtich\td.tinhtich\obj\Debug\td.tinhtich.exe.config
